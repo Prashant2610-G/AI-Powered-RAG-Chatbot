@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 AI-Powered RAG Chatbot
 
-## Getting Started
+A full-stack AI chatbot built using **Retrieval-Augmented Generation (RAG)** to provide accurate, context-aware responses from custom data sources. The application combines vector search with LLMs to deliver reliable and intelligent answers.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Features
+
+* 🧠 Context-aware responses using RAG architecture
+* 📄 Document ingestion and semantic search
+* 🔍 Embedding-based retrieval with vector database
+* ⚡ Real-time streaming responses using AI SDK
+* 🔐 Authentication and session management
+* 🎨 Clean and responsive chat interface
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js
+* React.js
+* TypeScript
+
+### Backend / AI
+
+* AI SDK (OpenRouter)
+* LLM APIs (OpenRouter)
+
+### Database
+
+* PostgreSQL (Neon) with Vector Support
+
+### ORM & Auth
+
+* Drizzle ORM
+* Clerk Authentication
+
+---
+
+## 📂 Project Structure
+
+```bash id="8dhj2n"
+├── app/
+├── components/
+├── lib/
+├── db/
+├── public/
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚙️ Installation & Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash id="r6v6rq"
+# Clone the repository
+git clone https://github.com/your-username/rag-chatbot.git
 
-## Learn More
+# Navigate to project folder
+cd rag-chatbot
 
-To learn more about Next.js, take a look at the following resources:
+# Install dependencies
+npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Run the project
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🧠 How It Works
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Documents are processed and converted into embeddings
+2. Embeddings are stored in a vector database
+3. User query is converted into embedding
+4. Relevant data is retrieved using similarity search
+5. Retrieved context is passed to LLM
+6. LLM generates accurate, context-based response
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📈 Future Improvements
+
+* Add file upload (PDF, DOCX support)
+* Improve retrieval accuracy with advanced chunking
+* Add chat history and memory
+* Enhance UI with typing indicators and animations
+* Optimize performance for large datasets
+
+---
+
+## 👨‍💻 Author
+
+**Prashant Kumar**
+🔗 GitHub: https://github.com/Prashant2610-G
+
+---
